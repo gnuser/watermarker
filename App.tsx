@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import WatermarkCanvas from './components/WatermarkCanvas';
 import Controls from './components/Controls';
-import AIAssistant from './components/AIAssistant';
 import { WatermarkSettings, DEFAULT_SETTINGS } from './types';
 import { useLocale } from './i18n/LocaleContext';
 
@@ -95,7 +94,6 @@ const App: React.FC = () => {
 
       </main>
 
-      <AIAssistant onSelectSuggestion={(text) => setSettings(prev => ({ ...prev, text }))} />
     </div>
   );
 };
