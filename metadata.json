@@ -1,0 +1,5 @@
+{
+  "name": "SecureMark - ID Watermarker",
+  "description": "A privacy-focused tool to add secure watermarks to ID cards and documents.",
+  "requestFramePermissions": []
+}

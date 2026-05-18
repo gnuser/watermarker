@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "watermarker",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-05-17",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    {
+      "pattern": "watermarker.xiajuan.app",
+      "custom_domain": true
+    }
+  ]
+}
